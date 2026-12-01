@@ -1,0 +1,13 @@
+def calculate_distance(x1, y1, x2, y2):
+    return ((x2 - x1) **2 + (y2 - y1) **2) **0.5
+def calculate_triangle_area(a, b, c):
+    semi_perimeter = (a+b+c)/2
+    return (semi_perimeter * (semi_perimeter - a) * (semi_perimeter - b) * (semi_perimeter - c)) ** 0.5
+x_a, y_a = map(float, input("Введите координаты точки А (x y) через пробел: "). split())
+x_b, y_b = map(float, input("Введите координаты точки B (x y) через пробел: "). split())
+x_c, y_c = map(float, input("Введите координаты точки C (x y) через пробел: "). split())
+side_ab = calculate_distance(x_a, y_a, x_b, y_b)
+side_bc = calculate_distance(x_b, y_b, x_c, y_c)
+side_ca = calculate_distance(x_c, y_c, x_a, y_a)
+triangle_area = calculate_triangle_area(side_ab, side_bc, side_ca)
+print(f"Площадь треугольника ABC составляет: {triangle_area:.2f}")
