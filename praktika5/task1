@@ -1,0 +1,7 @@
+TAX_PERC = 0.13
+all_income = float(input("Введите годовой доход в рублях: "))
+tax_amount = all_income * TAX_PERC
+hand_income = all_income - tax_amount
+print(f"Общая сумма дохода: {all_income:.2f} руб. ")
+print(f"Сумма рассчитанного налога: {tax_amount:.2f} руб. ")
+print(f"Сумма «на руки» после вычета налога: {hand_income:.2f} руб. ")
