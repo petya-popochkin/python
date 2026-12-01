@@ -1,0 +1,4 @@
+SEATS_PER_COMPARTMENT = 4
+seat=int(input("Введите номер места: "))
+cupe=(seat-1)//SEATS_PER_COMPARTMENT+1
+print(f"Номер купе: {cupe}")
