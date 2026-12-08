@@ -1,0 +1,11 @@
+pocket = int(input())
+if pocket < 0 or pocket > 36:
+    print("Ошибка ввода")
+elif pocket == 0:
+    print("Зеленый")
+elif (1 <= pocket <= 10 or 19 <= pocket <= 28) and pocket % 2 != 0:
+    print("Красный")
+elif (11 <= pocket <= 18 or 29 <= pocket <= 36) and pocket % 2 == 0:
+    print("Красный")
+else:
+    print("Черный")
