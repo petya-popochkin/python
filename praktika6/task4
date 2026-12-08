@@ -1,0 +1,8 @@
+stolb_1 = int(input())
+str_1 = int(input())
+stolb_2 = int(input())
+str_2 = int(input())
+if (stolb_1 - stolb_2) ** 2 == (str_1 - str_2) ** 2:
+    print("YES")
+else:
+    print("NO")
