@@ -1,0 +1,12 @@
+n = int(input("Введите количество чисел n (n >= 2): "))
+max_first = 0
+max_second = 0
+for i in range(n):
+    number = int(input())
+    if number > max_first:
+        max_second = max_first
+        max_first = number
+    elif number > max_second:
+        max_second = number
+print(max_first)
+print(max_second)
