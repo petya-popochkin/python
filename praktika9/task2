@@ -1,0 +1,11 @@
+other_people = 0
+found = False
+person = input()
+while person != "Левон":
+    if found:
+        other_people += 1
+    if person == "Александра":
+        found = True
+    person = input()
+else:
+    print(f"{other_people}")
