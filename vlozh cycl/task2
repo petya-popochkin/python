@@ -1,0 +1,12 @@
+n = int(input())
+for i in range(10):
+    if n<= 9:
+        break
+    sum = 0
+    for j in range(100):
+        if n == 0:
+            break
+        sum = sum + n % 10
+        n = n // 10
+    n = sum
+print(n)
