@@ -1,0 +1,11 @@
+for bulls in range(1, 11):
+    for cows in range(10, 21):
+        for baby_cows in range(1, 201):
+            if 10 * bulls + 5 * cows + 0.5 * baby_cows == 100 and (bulls + cows + baby_cows >= 1):
+                print(f"Быков: {bulls}, коров: {cows}, телят: {baby_cows}")
+                fin = True
+                break
+        if fin:
+            break
+    if fin:
+        break
