@@ -1,0 +1,7 @@
+word = input("Введите слово: ")
+symb_list = list(word)
+reversed_symb = symb_list[::-1]
+if symb_list == reversed_symb:
+    print("Это палиндром")
+else:
+    print("Не палиндром")
